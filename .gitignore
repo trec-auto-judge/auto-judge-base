@@ -18,6 +18,10 @@ venv/
 .ruff_cache/
 htmlcov/
 
+# Local environment files and LLM prompt caches
+.env.local*
+*.cache/
+
 # Agent instructions and settings stay local
 CLAUDE.md
 .claude/
