@@ -4,3 +4,20 @@ test-coverage
 .coverage
 *.egg-info/
 .beads/
+
+# Build output, caches and local environments
+build/
+dist/
+site/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+
+# Agent instructions and settings stay local
+CLAUDE.md
+.claude/
